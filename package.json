@@ -23,7 +23,7 @@
   },
   "packageManager": "npm@11.11.0",
   "dependencies": {
-    "@rhwp/core": "0.8.2",
+    "@rhwp/core": "0.9.1",
     "heic2any": "^0.0.4",
     "jszip": "^3.10.2",
     "pdf-lib": "^1.17.1",
